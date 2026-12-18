@@ -74,7 +74,6 @@ month,series,zone,price_eur_per_mw,avg_volume_mw,hours
 2026-01,fcrn,SE,22.97,,744
 2026-02,fcrn,SE,30.76,,672
 2026-03,fcrn,SE,20.37,,743
-2026-04,fcrn,SE,16.17,,336
 2020-01,fcrn,SE1,28.57,106.8,744
 2020-02,fcrn,SE1,16.63,118.6,696
 2020-03,fcrn,SE1,12.35,138.2,743
@@ -150,7 +149,6 @@ month,series,zone,price_eur_per_mw,avg_volume_mw,hours
 2026-01,fcrn,SE1,19.74,82.5,744
 2026-02,fcrn,SE1,32.29,42.1,672
 2026-03,fcrn,SE1,20.22,55.0,743
-2026-04,fcrn,SE1,16.26,65.5,336
 2020-01,fcrn,SE2,36.45,103.1,744
 2020-02,fcrn,SE2,20.7,102.4,696
 2020-03,fcrn,SE2,14.04,91.0,743
@@ -226,7 +224,6 @@ month,series,zone,price_eur_per_mw,avg_volume_mw,hours
 2026-01,fcrn,SE2,29.35,61.0,744
 2026-02,fcrn,SE2,34.57,77.1,672
 2026-03,fcrn,SE2,20.3,79.0,743
-2026-04,fcrn,SE2,16.0,62.2,336
 2020-01,fcrn,SE3,37.95,20.2,736
 2020-02,fcrn,SE3,20.78,18.5,645
 2020-03,fcrn,SE3,13.34,18.5,742
@@ -302,7 +299,6 @@ month,series,zone,price_eur_per_mw,avg_volume_mw,hours
 2026-01,fcrn,SE3,20.57,61.2,744
 2026-02,fcrn,SE3,26.94,82.2,672
 2026-03,fcrn,SE3,20.56,78.8,743
-2026-04,fcrn,SE3,16.21,88.2,336
 2020-10,fcrn,SE4,390.32,30.0,25
 2020-12,fcrn,SE4,26.11,1.5,420
 2021-01,fcrn,SE4,39.84,1.7,734
@@ -368,7 +364,6 @@ month,series,zone,price_eur_per_mw,avg_volume_mw,hours
 2026-01,fcrn,SE4,24.72,13.8,744
 2026-02,fcrn,SE4,28.31,18.2,672
 2026-03,fcrn,SE4,20.21,9.2,743
-2026-04,fcrn,SE4,16.24,6.0,336
 2020-01,fcrd_up,SE,37.15,,744
 2020-02,fcrd_up,SE,18.63,,696
 2020-03,fcrd_up,SE,14.12,,743
@@ -444,7 +439,6 @@ month,series,zone,price_eur_per_mw,avg_volume_mw,hours
 2026-01,fcrd_up,SE,6.71,,744
 2026-02,fcrd_up,SE,8.21,,672
 2026-03,fcrd_up,SE,3.72,,743
-2026-04,fcrd_up,SE,3.52,,336
 2020-01,fcrd_up,SE1,33.89,255.7,744
 2020-02,fcrd_up,SE1,17.13,241.8,696
 2020-03,fcrd_up,SE1,13.48,272.9,743
@@ -520,7 +514,6 @@ month,series,zone,price_eur_per_mw,avg_volume_mw,hours
 2026-01,fcrd_up,SE1,9.04,35.9,744
 2026-02,fcrd_up,SE1,9.36,35.4,672
 2026-03,fcrd_up,SE1,4.83,64.9,743
-2026-04,fcrd_up,SE1,3.72,57.2,336
 2020-01,fcrd_up,SE2,42.05,141.9,744
 2020-02,fcrd_up,SE2,20.6,136.5,696
 2020-03,fcrd_up,SE2,15.69,115.6,743
@@ -596,7 +589,6 @@ month,series,zone,price_eur_per_mw,avg_volume_mw,hours
 2026-01,fcrd_up,SE2,8.1,55.9,744
 2026-02,fcrd_up,SE2,9.4,63.5,672
 2026-03,fcrd_up,SE2,4.1,57.5,743
-2026-04,fcrd_up,SE2,3.75,42.5,336
 2020-01,fcrd_up,SE3,42.89,24.2,742
 2020-02,fcrd_up,SE3,22.86,22.3,696
 2020-03,fcrd_up,SE3,13.86,26.1,743
@@ -672,7 +664,6 @@ month,series,zone,price_eur_per_mw,avg_volume_mw,hours
 2026-01,fcrd_up,SE3,6.24,324.2,744
 2026-02,fcrd_up,SE3,8.01,321.0,672
 2026-03,fcrd_up,SE3,3.45,278.2,743
-2026-04,fcrd_up,SE3,3.4,319.6,336
 2020-12,fcrd_up,SE4,762.0,23.6,3
 2021-02,fcrd_up,SE4,872.0,23.6,14
 2021-03,fcrd_up,SE4,895.33,23.6,9
@@ -736,7 +727,6 @@ month,series,zone,price_eur_per_mw,avg_volume_mw,hours
 2026-01,fcrd_up,SE4,6.62,98.2,744
 2026-02,fcrd_up,SE4,7.69,96.7,672
 2026-03,fcrd_up,SE4,3.54,101.2,743
-2026-04,fcrd_up,SE4,3.67,102.4,336
 2022-01,fcrd_down,SE,26.41,,744
 2022-02,fcrd_down,SE,7.58,,672
 2022-03,fcrd_down,SE,7.15,,743
@@ -788,7 +778,6 @@ month,series,zone,price_eur_per_mw,avg_volume_mw,hours
 2026-01,fcrd_down,SE,1.15,,744
 2026-02,fcrd_down,SE,2.12,,672
 2026-03,fcrd_down,SE,4.74,,743
-2026-04,fcrd_down,SE,2.86,,336
 2022-01,fcrd_down,SE1,27.22,40.4,721
 2022-02,fcrd_down,SE1,7.52,28.0,626
 2022-03,fcrd_down,SE1,8.64,26.1,734
@@ -840,7 +829,6 @@ month,series,zone,price_eur_per_mw,avg_volume_mw,hours
 2026-01,fcrd_down,SE1,1.17,60.1,744
 2026-02,fcrd_down,SE1,2.48,57.1,672
 2026-03,fcrd_down,SE1,5.29,49.4,743
-2026-04,fcrd_down,SE1,2.95,36.2,336
 2022-01,fcrd_down,SE2,25.56,37.0,744
 2022-02,fcrd_down,SE2,7.62,50.2,672
 2022-03,fcrd_down,SE2,6.37,49.8,743
@@ -892,7 +880,6 @@ month,series,zone,price_eur_per_mw,avg_volume_mw,hours
 2026-01,fcrd_down,SE2,1.11,147.2,744
 2026-02,fcrd_down,SE2,1.97,166.1,672
 2026-03,fcrd_down,SE2,5.06,84.7,743
-2026-04,fcrd_down,SE2,3.15,68.1,336
 2022-02,fcrd_down,SE3,6.94,1.6,422
 2022-03,fcrd_down,SE3,7.08,1.6,599
 2022-04,fcrd_down,SE3,40.61,1.6,654
@@ -943,7 +930,6 @@ month,series,zone,price_eur_per_mw,avg_volume_mw,hours
 2026-01,fcrd_down,SE3,1.17,244.2,744
 2026-02,fcrd_down,SE3,2.14,222.0,672
 2026-03,fcrd_down,SE3,4.63,274.2,743
-2026-04,fcrd_down,SE3,2.81,295.3,336
 2023-01,fcrd_down,SE4,67.96,2.5,738
 2023-02,fcrd_down,SE4,24.47,2.8,672
 2023-03,fcrd_down,SE4,24.91,3.1,743
@@ -983,7 +969,6 @@ month,series,zone,price_eur_per_mw,avg_volume_mw,hours
 2026-01,fcrd_down,SE4,1.14,63.6,744
 2026-02,fcrd_down,SE4,2.12,62.3,672
 2026-03,fcrd_down,SE4,4.49,90.2,743
-2026-04,fcrd_down,SE4,2.77,103.4,336
 2022-05,afrr_up,SE,125.12,,424
 2022-06,afrr_up,SE,219.57,,604
 2022-07,afrr_up,SE,87.73,,620

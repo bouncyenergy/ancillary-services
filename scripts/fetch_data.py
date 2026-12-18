@@ -154,6 +154,20 @@ def month_range(a, b):
     return out
 
 
+def trim_partial_last_month(series_out, months):
+    """Frozen (discontinued) FCR datasets end mid-month; drop that incomplete last month."""
+    for s in series_out:
+        if s["dataset"] != "fcr":
+            continue
+        h = s["zones"]["SE"]["h"]
+        idx = max(i for i, x in enumerate(h) if x > 0)
+        y, m = int(months[idx][:4]), int(months[idx][5:7])
+        days = (datetime.date(y + (m == 12), m % 12 + 1, 1) - datetime.date(y, m, 1)).days
+        if h[idx] < 0.9 * days * 24:
+            for d in s["zones"].values():
+                d["p"][idx] = None; d["v"][idx] = None; d["h"][idx] = 0
+
+
 def main():
     today = datetime.datetime.now(datetime.timezone.utc).date()
     this_month = today.strftime("%Y-%m")
@@ -198,11 +212,13 @@ def main():
                 "v": [None if zm.get(m) is None or zm[m][1] is None else round(zm[m][1], 1) for m in months],
                 "h": [0 if zm.get(m) is None else zm[m][2] for m in months],
             }
-        have = [m for m, h in zip(months, zs["SE"]["h"]) if h > 0]
-        if not have:
-            fail(f"series {sid}: no data")
-        last_month[sid] = have[-1]
         series_out.append({"id": sid, "label": label, "dataset": ds, "direction": direction, "zones": zs})
+    trim_partial_last_month(series_out, months)
+    for s in series_out:
+        have = [m for m, h in zip(months, s["zones"]["SE"]["h"]) if h > 0]
+        if not have:
+            fail(f"series {s['id']}: no data")
+        last_month[s["id"]] = have[-1]
 
     # Freshness: the continuously updated datasets must reach the last complete month
     expected_last = (today.replace(day=1) - datetime.timedelta(days=1)).strftime("%Y-%m")
