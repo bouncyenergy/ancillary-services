@@ -157,6 +157,8 @@ def month_range(a, b):
 def main():
     today = datetime.datetime.now(datetime.timezone.utc).date()
     this_month = today.strftime("%Y-%m")
+    os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
+    os.makedirs(os.path.join(ROOT, "docs"), exist_ok=True)
     cache_path = os.path.join(ROOT, "data", "fcr-cache.json")
     cache = json.load(open(cache_path)) if os.path.exists(cache_path) else None
     result, totals = {}, {}
