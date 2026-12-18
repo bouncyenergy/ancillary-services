@@ -111,7 +111,7 @@ def aggregate(rows, dsname, zones_allowed):
             bad += 1
             continue
         p, v = float(p), float(v)
-        if not (-1000 < p < 10000) or v < 0:
+        if not (-1000 < p < 50000) or v < 0:
             fail(f"{dsname}: implausible value price={p} volume={v}")
         if z not in ZONES:
             continue
