@@ -30,6 +30,7 @@ section h2{font-size:19px;margin-bottom:4px}.sub{color:var(--mut);font-size:13.5
 .seg button.on{background:var(--cer);color:#fff}
 .row{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-bottom:12px}.row label{font-size:13px;color:var(--mut)}
 table{border-collapse:collapse;width:100%;font-size:14px}
+th small{font-weight:400;font-size:11px;color:#8a949c}
 th{font:500 12.5px Inter;color:var(--mut);text-align:right;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
 th:first-child,td:first-child{text-align:left}
 td{padding:7px 10px;border-bottom:1px solid #eef1ed;text-align:right;font-variant-numeric:tabular-nums}
@@ -70,6 +71,7 @@ footer{max-width:1180px;margin:0 auto;padding:0 20px 36px;font-size:12.5px;color
   <p class="sub">All products for the selected zone. Windows end at each product's last month with data, shown in the second column.</p>
   <div class="row"><label>Zone</label><div class="seg" id="zoneSeg"></div></div>
   <div style="overflow-x:auto"><table id="tbl"></table></div>
+  <p class="mut" style="margin-top:10px"><b>Price:</b> what a provider is paid per MW of reserved capacity per hour. <b>Rolling 12M avg:</b> average of the 12 months up to the product's last month; <b>Previous 12M avg:</b> the 12 months before that; <b>Change</b> compares the two. <b>Avg volume:</b> average contracted capacity in MW per hour with data (reserved capacity, not delivered energy); shown per zone only, so it is blank for Sweden as a whole. <b>Hours with data:</b> hours in the last month for which Svenska kraftnät published a result; a full month is 720–744 hours, and a low number (typically aFRR up) means the price rests on few hours.</p>
 </section>
 
 <section class="notes">
@@ -165,7 +167,7 @@ function chips(){
 function setView(k){st.view=k;if(k==="vol"){st.sel=st.sel.filter(z=>z!=="SE");if(!st.sel.length)st.sel=["SE3"]}else if(!st.sel.length)st.sel=["SE"];}
 
 function table(){
- const z=st.zone;let h="<thead><tr><th>Product</th><th>Last month</th><th>Price, last month</th><th>Rolling 12M avg</th><th>Previous 12M avg</th><th>Change</th><th>Avg volume (MW)</th><th>Hours published</th></tr></thead><tbody>";
+ const z=st.zone;let h="<thead><tr><th>Product</th><th>Last month</th><th>Price, last month<br><small>EUR/MW per hour</small></th><th>Rolling 12M avg<br><small>EUR/MW per hour</small></th><th>Previous 12M avg<br><small>EUR/MW per hour</small></th><th>Change<br><small>12M vs previous 12M</small></th><th>Avg volume<br><small>MW per hour</small></th><th>Hours with data<br><small>in last month</small></th></tr></thead><tbody>";
  S.forEach(s=>{
   const p=vals(s,z,"price"),v=s.zones[z].v,hh=s.zones[z].h;
   let li=-1;for(let i=p.length-1;i>=0;i--){if(p[i]!=null){li=i;break}}
