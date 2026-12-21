@@ -20,7 +20,7 @@ header{background:var(--navy);color:#fff;padding:18px 28px;display:flex;align-it
 .src small{display:block;color:#8fa0ad;font-size:10.5px;letter-spacing:.4px;text-transform:uppercase}.src b{font:600 16px "Space Grotesk",Inter,sans-serif}.src em{display:block;font-style:normal;color:#cfd6dc;font-size:11.5px}
 .src:hover{border-color:var(--cer)}
 header h1{font-size:22px}header p{margin:2px 0 0;color:#aeb9c2;font-size:13px}
-main{max-width:1180px;margin:0 auto;padding:22px 20px 40px}
+main{max-width:1080px;margin:0 auto;padding:10px 20px 40px}
 section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin-bottom:20px}
 section h2{font-size:19px;margin-bottom:4px}.sub{color:var(--mut);font-size:13.5px;margin:0 0 14px}
 .warn{background:#fdf0f4;border:1px solid #f3c3d3;color:#8a1240;border-radius:10px;padding:9px 12px;font-size:13.5px;margin:0 0 18px}
@@ -42,23 +42,32 @@ td:first-child{font-weight:600}.pos{color:#1c7c4a}.neg{color:#c0392b}.mut{color:
 .canvas{position:relative;height:420px}
 .notes p,.notes li{font-size:13.5px;color:#34424e}.notes h3{font-size:14.5px;margin:16px 0 4px}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:6px 28px}@media(max-width:800px){.grid2{grid-template-columns:1fr}}
-footer{max-width:1180px;margin:0 auto;padding:0 20px 36px;font-size:12.5px;color:var(--mut)}footer a{color:var(--cer)}
-.xnav{background:#fff;border-bottom:1px solid #dfe3e6}
-.xnav-in{max-width:1180px;margin:0 auto;padding:0 20px;display:flex;align-items:center;gap:6px;overflow-x:auto;white-space:nowrap}
-.xnav a{display:inline-block;padding:11px 14px;font:600 14px/1.2 Inter,system-ui,sans-serif;color:#14202B;text-decoration:none;border-bottom:3px solid transparent}
-.xnav a:hover{color:#D3165A}
-.xnav a[aria-current="page"]{border-bottom-color:#D3165A}
-.xnav .home{color:#5b6770;font-weight:500;margin-right:10px}
+footer{max-width:1080px;margin:0 auto;padding:0 20px 36px;font-size:12.5px;color:var(--mut)}footer a{color:var(--cer)}
+
+/* Market insights frame (same as bouncy-data) */
+.mi-bar{position:sticky;top:0;z-index:50;background:#14202b}
+.mi-bar-in{max-width:1080px;margin:0 auto;padding:0 20px;height:64px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.mi-bar .logo{display:block;line-height:0}.mi-bar .logo img{display:block;height:38px;width:auto}
+.mi-bar .back{display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border:1px solid #3a4b5a;border-radius:10px;color:#fff;text-decoration:none;font:600 14px/1.2 Inter,system-ui,sans-serif;background:transparent}
+.mi-bar .back:hover{border-color:#d3165a;color:#fff}.mi-bar .back .short{display:none}
+@media(max-width:520px){.mi-bar-in{height:56px}.mi-bar .logo img{height:32px}.mi-bar .back .long{display:none}.mi-bar .back .short{display:inline}}
+.mi-head{max-width:1080px;margin:0 auto;padding:36px 20px 0}
+.mi-head h1{font:700 clamp(28px,5vw,42px)/1.1 "Space Grotesk","Segoe UI",system-ui,sans-serif;letter-spacing:-.015em;margin:0 0 12px;text-wrap:balance;color:#14202b}
+.mi-head .lede{color:#526171;margin:0 0 16px;font-size:17px;line-height:1.55;max-width:66ch}
+.mi-head .srcline{margin:0 0 28px;font-size:14px;color:#526171}.mi-head .srcline a{color:#14202b;font-weight:600;text-decoration:none;border-bottom:1px solid #d3165a}
+.mi-head .srcline a:hover{color:#d3165a}
+.mi-tabs{display:flex;gap:22px;border-bottom:1px solid #d9ddd6;margin-bottom:6px;overflow-x:auto}
+.mi-tabs a{font:600 15px Inter,system-ui,sans-serif;border-bottom:3px solid transparent;color:#526171;padding:8px 0 9px;white-space:nowrap;text-decoration:none}
+.mi-tabs a:hover{color:#d3165a}.mi-tabs a[aria-selected="true"]{color:#14202b;border-bottom-color:#d3165a}
+body.print .mi-chrome{display:none}
 </style>
 </head>
 <body>
-<nav class="xnav" aria-label="Market insights"><div class="xnav-in"><a class="home" href="https://bouncyenergy.com/">&larr; bouncyenergy.com</a><a href="https://bouncyenergy.github.io/bouncy-data/#overview">Overview</a><a href="https://bouncyenergy.github.io/bouncy-data/#duck">Duck curve</a><a href="https://bouncyenergy.github.io/bouncy-data/#solar">Solar park + BESS</a><a href="https://bouncyenergy.github.io/storage-index/">BESS revenue index</a><a href="https://bouncyenergy.github.io/ancillary-services/" aria-current="page">Balancing markets Sweden</a></div></nav>
+<div class="mi-chrome">
+<div class="mi-bar"><div class="mi-bar-in"><a class="logo" href="https://bouncyenergy.com/" aria-label="Bouncy Energy Development"><img src="https://bouncyenergy.com/media/2026/11/bouncy-logo-cerise.png" alt="Bouncy Energy Development" width="1200" height="477"></a><div style="display:flex;align-items:center;gap:8px"><a class="back" href="https://tools.bouncyenergy.com/">Site studies</a><a class="back" href="https://bouncyenergy.com/"><span aria-hidden="true">&larr;</span> <span class="long">Back to bouncyenergy.com</span><span class="short">Back</span></a></div></div></div>
+<div class="mi-head"><h1>Balancing markets Sweden</h1><p class="lede">Capacity prices and volumes for FCR, aFRR and mFRR in the four Swedish bidding zones. Monthly data, analysis by Bouncy Energy Development.</p><p class="srcline">Data source: <a href="https://data.svk.se/" target="_blank" rel="noopener">Svenska kraftnät, open data (CC BY 4.0) ↗</a></p><nav class="mi-tabs" aria-label="Market insights"><a href="https://bouncyenergy.github.io/bouncy-data/#overview">Overview</a><a href="https://bouncyenergy.github.io/bouncy-data/#duck">Duck curve</a><a href="https://bouncyenergy.github.io/bouncy-data/#solar">Solar park + BESS</a><a href="https://bouncyenergy.github.io/storage-index/">BESS revenue index</a><a href="https://bouncyenergy.github.io/ancillary-services/" aria-selected="true" aria-current="page">Balancing markets Sweden</a></nav></div>
+</div>
 
-<header>
-  <div class="logo"><b>Bouncy</b><span>Energy Development</span><i>Bounce Forward</i></div>
-  <div><h1>Balancing markets Sweden – FCR, aFRR, mFRR</h1><p>FCR, aFRR and mFRR capacity prices and volumes · monthly data · analysis by Bouncy Energy Development</p></div>
-  <a class="src" href="https://data.svk.se/" target="_blank" rel="noopener"><small>Data source</small><b>Svenska kraftnät</b><em>Open data, CC BY 4.0 ↗</em></a>
-</header>
 <main>
 <div class="warn" id="note"><b>Please note:</b> prices are monthly volume-weighted averages of capacity-market results in EUR/MW per hour. The FCR series ends in March 2026 and its pricing method changed in February 2024, and aFRR up is only partly published. These are <b>capacity payments only</b>: energy activation revenue (mFRR EAM, aFRR energy) is not included.<a href="#fn"> *</a></div>
 
