@@ -52,7 +52,7 @@ footer{max-width:1180px;margin:0 auto;padding:0 20px 36px;font-size:12.5px;color
   <a class="src" href="https://data.svk.se/" target="_blank" rel="noopener"><small>Data source</small><b>Svenska kraftnät</b><em>Open data, CC BY 4.0 ↗</em></a>
 </header>
 <main>
-<div class="warn" id="note"><b>Please note:</b> prices are monthly volume-weighted averages of capacity-market results in EUR/MW per hour. The FCR series ends in March 2026 and its pricing method changed in February 2024, and aFRR up is only partly published.<a href="#fn"> *</a></div>
+<div class="warn" id="note"><b>Please note:</b> prices are monthly volume-weighted averages of capacity-market results in EUR/MW per hour. The FCR series ends in March 2026 and its pricing method changed in February 2024, and aFRR up is only partly published. These are <b>capacity payments only</b>: energy activation revenue (mFRR EAM, aFRR energy) is not included.<a href="#fn"> *</a></div>
 
 <section>
   <h2>Development over time</h2>
@@ -83,7 +83,7 @@ footer{max-width:1180px;margin:0 auto;padding:0 20px 36px;font-size:12.5px;color
     <div><h3>aFRR – automatic Frequency Restoration Reserve</h3>
       <p>Follows a control signal from the system operator and restores the frequency, which releases the FCR. Capacity is procured per bidding zone, up and down.</p></div>
     <div><h3>mFRR – manual Frequency Restoration Reserve</h3>
-      <p>Activated manually and more slowly than aFRR. The mFRR capacity market in the data starts on 18 October 2023.</p></div>
+      <p>Activated manually and more slowly than aFRR. Capacity is bought in advance in the <b>mFRR capacity market (mFRR CM)</b>, which starts on 18 October 2023 in the data. The energy that is actually activated is paid separately in the <b>mFRR energy activation market (mFRR EAM)</b>, a Nordic market with 15-minute resolution since 4 March 2025. This page shows the capacity market only.</p></div>
     <div><h3>How to read the prices</h3>
       <p>The price is what a provider is paid per MW of reserved capacity per hour, in EUR/MW. If a MW were awarded every hour of a year, 10 EUR/MW would correspond to about 87,600 EUR per MW and year. That is an illustration of scale, not a forecast: awards depend on volumes, availability and competition.</p></div>
   </div>
@@ -93,7 +93,8 @@ footer{max-width:1180px;margin:0 auto;padding:0 20px 36px;font-size:12.5px;color
     <li><b>FCR pricing changed.</b> Before 1 February 2024 the published FCR prices are average prices of contracted capacity. From that date they are marginal prices per auction. The dashed line in the FCR charts marks the change, so the level before and after is not directly comparable. FCR-D down is only available from December 2021.</li>
     <li><b>FCR data ends in April 2026.</b> Svenska kraftnät has stopped updating the FCR datasets, and the last data is from mid-April. The incomplete April is not shown, so the FCR lines end in March 2026. The overview table shows the last month for each product.</li>
     <li><b>aFRR is partial.</b> Only hours with local procurement in Sweden are published, so aFRR up in particular is thin in many months. Months with fewer than 24 hours are hidden.</li>
-    <li><b>mFRR</b> starts in October 2023, when the market opened.</li>
+    <li><b>Capacity payments only.</b> All series are capacity prices (EUR per MW and hour). A provider that is activated also earns energy payments, for example in the mFRR EAM, and these are not included. The figures therefore show part of the revenue from these markets, not all of it.</li>
+    <li><b>mFRR CM</b> starts in October 2023, when the market opened.</li>
     <li><b>Averages.</b> The "Sweden" series is the volume-weighted average over SE1–SE4. Volumes are the average contracted MW per hour with data, shown per bidding zone. For FCR, Svenska kraftnät describes the volume as the total in the joint market with Denmark DK2, so FCR volumes should be read with that in mind.</li>
     <li>The current, incomplete month is not shown.</li>
   </ul>

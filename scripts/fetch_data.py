@@ -26,10 +26,10 @@ SERIES = [
     ("fcrn",      "FCR-N",      "fcr",  "FCRN",               "symmetric"),
     ("fcrd_up",   "FCR-D up",   "fcr",  "FCRD",               "up"),
     ("fcrd_down", "FCR-D down", "fcr",  "FCRD",               "down"),
-    ("afrr_up",   "aFRR up",    "afrr", "aFRRCapacityMarket", "up"),
-    ("afrr_down", "aFRR down",  "afrr", "aFRRCapacityMarket", "down"),
-    ("mfrr_up",   "mFRR up",    "mfrr", "mFRRCapacityMarket", "up"),
-    ("mfrr_down", "mFRR down",  "mfrr", "mFRRCapacityMarket", "down"),
+    ("afrr_up",   "aFRR CM up",    "afrr", "aFRRCapacityMarket", "up"),
+    ("afrr_down", "aFRR CM down",  "afrr", "aFRRCapacityMarket", "down"),
+    ("mfrr_up",   "mFRR CM up",    "mfrr", "mFRRCapacityMarket", "up"),
+    ("mfrr_down", "mFRR CM down",  "mfrr", "mFRRCapacityMarket", "down"),
 ]
 DATASETS = {  # name on data.svk.se -> minimum plausible row count, frozen (no longer updated by SvK)
     "afrr": ("afrr_capacity_market", 50000, False),
