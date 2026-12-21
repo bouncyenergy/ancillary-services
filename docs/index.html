@@ -43,9 +43,17 @@ td:first-child{font-weight:600}.pos{color:#1c7c4a}.neg{color:#c0392b}.mut{color:
 .notes p,.notes li{font-size:13.5px;color:#34424e}.notes h3{font-size:14.5px;margin:16px 0 4px}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:6px 28px}@media(max-width:800px){.grid2{grid-template-columns:1fr}}
 footer{max-width:1180px;margin:0 auto;padding:0 20px 36px;font-size:12.5px;color:var(--mut)}footer a{color:var(--cer)}
+.xnav{background:#fff;border-bottom:1px solid #dfe3e6}
+.xnav-in{max-width:1180px;margin:0 auto;padding:0 20px;display:flex;align-items:center;gap:6px;overflow-x:auto;white-space:nowrap}
+.xnav a{display:inline-block;padding:11px 14px;font:600 14px/1.2 Inter,system-ui,sans-serif;color:#14202B;text-decoration:none;border-bottom:3px solid transparent}
+.xnav a:hover{color:#D3165A}
+.xnav a[aria-current="page"]{border-bottom-color:#D3165A}
+.xnav .home{color:#5b6770;font-weight:500;margin-right:10px}
 </style>
 </head>
 <body>
+<nav class="xnav" aria-label="Market insights"><div class="xnav-in"><a class="home" href="https://bouncyenergy.com/">&larr; bouncyenergy.com</a><a href="https://bouncyenergy.github.io/bouncy-data/">Electricity market</a><a href="https://bouncyenergy.github.io/storage-index/">BESS revenue index</a><a href="https://bouncyenergy.github.io/ancillary-services/" aria-current="page">Balancing markets Sweden</a></div></nav>
+
 <header>
   <div class="logo"><b>Bouncy</b><span>Energy Development</span><i>Bounce Forward</i></div>
   <div><h1>Balancing markets Sweden – FCR, aFRR, mFRR</h1><p>FCR, aFRR and mFRR capacity prices and volumes · monthly data · analysis by Bouncy Energy Development</p></div>
