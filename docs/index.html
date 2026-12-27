@@ -135,7 +135,7 @@ document.getElementById("upd").textContent=D.updated||"";
 
 // month values with coverage rule applied
 function vals(s,z,kind){const d=s.zones[z];return d[kind==="price"?"p":"v"].map((x,i)=>d.h[i]>=MINH?x:null)}
-function roll(a){return a.map((_,i)=>{if(i<11)return null;const w=a.slice(i-11,i+1).filter(x=>x!=null);return w.length>=8?w.reduce((p,c)=>p+c,0)/w.length:null})}
+function roll(a){let L=-1;a.forEach((v,k)=>{if(v!=null)L=k});return a.map((_,i)=>{if(i<11||i>L)return null;const w=a.slice(i-11,i+1).filter(x=>x!=null);return w.length>=8?w.reduce((p,c)=>p+c,0)/w.length:null})}
 const avgOf=w=>{w=w.filter(x=>x!=null);return w.length>=8?w.reduce((p,c)=>p+c,0)/w.length:null};
 
 function seg(id,opts,cur,cb){const el=document.getElementById(id);el.innerHTML="";
@@ -147,7 +147,14 @@ const brk={id:"brk",afterDraw(c){
  const labels=c.data.labels,i=labels.indexOf(FCRBREAK);if(i<0)return;
  const x=c.scales.x.getPixelForValue(i),{top,bottom}=c.chartArea,g=c.ctx;
  g.save();g.strokeStyle="#D3165A";g.setLineDash([5,4]);g.lineWidth=1;g.beginPath();g.moveTo(x,top);g.lineTo(x,bottom);g.stroke();g.setLineDash([]);
- g.fillStyle="#D3165A";g.font="11px Inter";g.fillText("FCR: marginal pricing from Feb 2024 *",x+5,top+12);g.restore()}};
+ g.fillStyle="#D3165A";g.font="11px Inter";g.fillText("FCR: marginal pricing from Feb 2024 *",x+5,top+12);g.restore();
+ const fp=ser("fcrn").zones.SE.p;let li=-1;fp.forEach((v,k)=>{if(v!=null)li=k});
+ const lastAll=Math.max(...D.series.map(s=>{let m=-1;s.zones.SE.p.forEach((v,k)=>{if(v!=null)m=k});return m}));
+ if(li<0||li>=lastAll)return;
+ const lm=D.months[li],j=labels.indexOf(lm);if(j<0)return;
+ const x2=c.scales.x.getPixelForValue(j),mn=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][+lm.slice(5)-1]+" "+lm.slice(0,4);
+ g.save();g.strokeStyle="#D3165A";g.setLineDash([5,4]);g.lineWidth=1;g.beginPath();g.moveTo(x2,top);g.lineTo(x2,bottom);g.stroke();g.setLineDash([]);
+ g.fillStyle="#D3165A";g.font="11px Inter";g.textAlign="right";g.fillText("FCR data ends "+mn+" *",x2-5,top+26);g.restore()}};
 
 let chart;
 function drawChart(){
