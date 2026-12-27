@@ -53,22 +53,24 @@ footer{max-width:1080px;margin:0 auto;padding:0 20px 36px;font-size:12.5px;color
 @media(max-width:520px){.mi-bar-in{height:56px}.mi-bar .logo img{height:32px}.mi-bar .back .long{display:none}.mi-bar .back .short{display:inline}}
 .mi-head{max-width:1080px;margin:0 auto;padding:36px 20px 0}
 .mi-head h1{font:700 clamp(28px,5vw,42px)/1.1 "Space Grotesk","Segoe UI",system-ui,sans-serif;letter-spacing:-.015em;margin:0 0 12px;text-wrap:balance;color:#14202b}
-.mi-head .lede{color:#526171;margin:0 0 16px;font-size:17px;line-height:1.55;max-width:66ch}
+.mi-head .lede{color:#526171;margin:0 0 28px;font-size:17px;line-height:1.55;max-width:66ch}
 .mi-head .srcline{margin:0 0 28px;font-size:14px;color:#526171}.mi-head .srcline a{color:#14202b;font-weight:600;text-decoration:none;border-bottom:1px solid #d3165a}
 .mi-head .srcline a:hover{color:#d3165a}
 .mi-tabs{display:flex;gap:22px;border-bottom:1px solid #d9ddd6;margin-bottom:6px;overflow-x:auto}
 .mi-tabs a{font:600 15px Inter,system-ui,sans-serif;border-bottom:3px solid transparent;color:#526171;padding:8px 0 9px;white-space:nowrap;text-decoration:none}
 .mi-tabs a:hover{color:#d3165a}.mi-tabs a[aria-selected="true"]{color:#14202b;border-bottom-color:#d3165a}
 body.print .mi-chrome{display:none}
+.pageintro{color:#526171;font-size:14.5px;margin:6px 0 16px;max-width:90ch}.pageintro a{color:#14202b;font-weight:600;text-decoration:none;border-bottom:1px solid #d3165a}.pageintro a:hover{color:#d3165a}
 </style>
 </head>
 <body>
 <div class="mi-chrome">
 <div class="mi-bar"><div class="mi-bar-in"><a class="logo" href="https://bouncyenergy.com/" aria-label="Bouncy Energy Development"><img src="https://bouncyenergy.com/media/2026/11/bouncy-logo-cerise.png" alt="Bouncy Energy Development" width="1200" height="477"></a><div style="display:flex;align-items:center;gap:8px"><a class="back" href="https://tools.bouncyenergy.com/">Site studies</a><a class="back" href="https://bouncyenergy.com/"><span aria-hidden="true">&larr;</span> <span class="long">Back to bouncyenergy.com</span><span class="short">Back</span></a></div></div></div>
-<div class="mi-head"><h1>Balancing markets Sweden</h1><p class="lede">Capacity prices and volumes for FCR, aFRR and mFRR in the four Swedish bidding zones. Monthly data, analysis by Bouncy Energy Development.</p><p class="srcline">Data source: <a href="https://data.svk.se/" target="_blank" rel="noopener">Svenska kraftnät, open data (CC BY 4.0) ↗</a></p><nav class="mi-tabs" aria-label="Market insights"><a href="https://insights.bouncyenergy.com/bouncy-data/#overview">Overview</a><a href="https://insights.bouncyenergy.com/bouncy-data/#duck">Duck curve</a><a href="https://insights.bouncyenergy.com/bouncy-data/#solar">Solar park + BESS</a><a href="https://insights.bouncyenergy.com/storage-index/">BESS revenue index</a><a href="https://insights.bouncyenergy.com/ancillary-services/" aria-selected="true" aria-current="page">Balancing markets Sweden</a></nav></div>
+<div class="mi-head"><h1>Market insights</h1><p class="lede">Electricity prices, battery revenues and balancing markets in Sweden and Europe. Data and analysis by Bouncy Energy Development.</p><nav class="mi-tabs" aria-label="Market insights"><a href="https://insights.bouncyenergy.com/bouncy-data/#overview">Overview</a><a href="https://insights.bouncyenergy.com/bouncy-data/#duck">Duck curve</a><a href="https://insights.bouncyenergy.com/bouncy-data/#solar">Solar park + BESS</a><a href="https://insights.bouncyenergy.com/storage-index/">BESS revenue index</a><a href="https://insights.bouncyenergy.com/ancillary-services/" aria-selected="true" aria-current="page">Balancing markets Sweden</a></nav></div>
 </div>
 
 <main>
+<p class="pageintro">Capacity prices and volumes for FCR, aFRR and mFRR in the four Swedish bidding zones, by month. Data source: <a href="https://data.svk.se/" target="_blank" rel="noopener">Svenska kraftnät, open data (CC BY 4.0) ↗</a></p>
 <div class="warn" id="note"><b>Please note:</b> prices are monthly volume-weighted averages of capacity-market results in EUR/MW per hour. The FCR series ends in March 2026 and its pricing method changed in February 2024, and aFRR up is only partly published. These are <b>capacity payments only</b>: energy activation revenue (mFRR EAM, aFRR energy) is not included.<a href="#fn"> *</a></div>
 
 <section>
