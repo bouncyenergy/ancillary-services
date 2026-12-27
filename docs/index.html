@@ -126,7 +126,7 @@ const D=window.ANCILLARY, M=D.months, S=D.series;
 const MINH=24;
 const PCOL={fcrn:"#1b4f72",fcrd_up:"#2e86c1",fcrd_down:"#85c1e9",afrr_up:"#16a085",afrr_down:"#7dcea0",mfrr_up:"#D3165A",mfrr_down:"#f1948a"};
 const ZCOL={SE:"#D3165A",SE1:"#1b4f72",SE2:"#2e86c1",SE3:"#16a085",SE4:"#7dcea0"};
-const ZLAB={SE:"Sweden (volume-weighted)",SE1:"SE1",SE2:"SE2",SE3:"SE3",SE4:"SE4"};
+const ZLAB={SE:"Sweden – volume-weighted average of SE1–SE4",SE1:"SE1",SE2:"SE2",SE3:"SE3",SE4:"SE4"};
 const ZONES=["SE","SE1","SE2","SE3","SE4"];
 let st={prod:"all",view:"price",sm:"roll",sel:["SE"],zone:"SE"};
 const ser=id=>S.find(s=>s.id===id);
@@ -180,7 +180,7 @@ function chips(){
   if(all||volSE){b.disabled=true}
   b.onclick=()=>{if(b.disabled)return;st.sel=on?st.sel.filter(x=>x!==z):[...st.sel,z];if(!st.sel.length)st.sel=[z];chips();drawChart()};
   c.appendChild(b)});
- if(all){const p=document.createElement("span");p.className="mut";p.textContent="Showing all products for Sweden (volume-weighted). Choose a single product to compare zones or see volumes.";c.appendChild(p)}
+ if(all){const p=document.createElement("span");p.className="mut";p.textContent="Showing all products for Sweden, as the volume-weighted average of the four zones (not a single market price). Choose a single product to compare zones or see volumes.";c.appendChild(p)}
 }
 function setView(k){st.view=k;if(k==="vol"){st.sel=st.sel.filter(z=>z!=="SE");if(!st.sel.length)st.sel=["SE3"]}else if(!st.sel.length)st.sel=["SE"];}
 
